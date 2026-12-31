@@ -59,8 +59,8 @@ modules:
     buildsystem: simple
     sources:
       - type: archive
-        url: https://github.com/lavenderdotpet/LibreQuake/releases/download/v0.09-beta/full.zip
-        sha256: 623e463b35811216244f9ba15e0c45abc1765288650b5e3d36a899b35e4bcf3d
+        url: https://github.com/lavenderdotpet/LibreQuake/releases/download/v0.10-beta/full.zip
+        sha256: 16b089867af01ad6bd491e6f553604ab893882ae4fea671a6a12493ca64b928c
         x-checker-data:
           type: json
           url: https://api.github.com/repos/lavenderdotpet/LibreQuake/releases/latest
